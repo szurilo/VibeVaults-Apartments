@@ -77,7 +77,7 @@ export default function Home() {
               href="#apartments"
               className="rounded-full bg-white px-7 py-3 text-sm font-medium text-teal-900 transition-transform hover:-translate-y-0.5"
             >
-              Browse apartments
+              See apartments
             </Link>
             <Link
               href="/apartments?type=penthouse"
