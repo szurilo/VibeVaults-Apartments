@@ -27,7 +27,7 @@ export default function RootLayout({
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />
-        <script src="https://www.vibe-vaults.com/widget.js" data-key="a37f0627d44203135284e78ac9365e0e" async></script>
+        <script src="https://www.vibe-vaults.com/widget.js" data-key="407d985012370eed91404628db1f4738" async></script>
       </body>
     </html>
   );
